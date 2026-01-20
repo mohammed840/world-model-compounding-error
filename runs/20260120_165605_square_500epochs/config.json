@@ -1,0 +1,16 @@
+{
+  "hdf5_path": "datasets/square/ph/image_v15.hdf5",
+  "image_key": "agentview_image",
+  "image_size": 84,
+  "latent_dim": 256,
+  "hidden_dim": 256,
+  "ensemble_size": 3,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "epochs": 500,
+  "alpha": 1.0,
+  "beta": 5.0,
+  "seed": 42,
+  "device": "mps",
+  "timestamp": "2026-01-20T16:56:20.759483"
+}
