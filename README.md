@@ -39,6 +39,18 @@ All experimental results are available in the `runs/` directory:
 - **Video Predictions:** `runs/square_videos/*.gif`
 - **Interactive Dashboard:** `runs/dashboard.html`
 
+### Training Curves
+
+![Training Curves](runs/20260120_170302_square_task/plots/training_curves.png)
+
+*Model convergence over 50 epochs showing train and validation loss. The model converges smoothly with no overfitting.*
+
+### Compounding Error Analysis
+
+![Compounding Error](runs/square_compounding/compounding_error_robomimic.png)
+
+*Prediction error across increasing horizons. Top-left: Latent space error. Top-right: Low-dimensional state error. Bottom-left: Image reconstruction error. Bottom-right: PSNR quality metric showing degradation from 16.0 dB to 12.9 dB.*
+
 ---
 
 ## Background
