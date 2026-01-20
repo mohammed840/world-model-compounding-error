@@ -51,6 +51,18 @@ All experimental results are available in the `runs/` directory:
 
 *Prediction error across increasing horizons. Top-left: Latent space error. Top-right: Low-dimensional state error. Bottom-left: Image reconstruction error. Bottom-right: PSNR quality metric showing degradation from 16.0 dB to 12.9 dB.*
 
+### Video Predictions (Ground Truth vs Model)
+
+Side-by-side comparison of real robot data (left) and model predictions (right):
+
+![Demo 1](runs/square_videos/prediction_demo15_start1.gif)
+
+![Demo 2](runs/square_videos/prediction_demo30_start52.gif)
+
+![Demo 3](runs/square_videos/prediction_demo95_start18.gif)
+
+*Left: Ground truth from RoboMimic dataset. Right: World model predictions. Note how predictions become static over time—this is compounding error in action.*
+
 ---
 
 ## Background
